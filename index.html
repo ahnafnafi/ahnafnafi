@@ -33,6 +33,10 @@ ul{list-style:none}
 .prob{font-size:1.25rem;line-height:1.4}
 h4{font-size:1.125rem;font-weight:600;margin:1.1rem 0 .3rem}
 .dec{list-style:disc;padding-left:1.2rem;max-width:60ch}.dec li{margin-bottom:.25rem}
+.try{margin-top:.9rem;font-size:1rem;color:var(--soft)}.try a{font-size:1.25rem;font-weight:600}
+.phones,.camp{grid-column:1/-1;display:grid;gap:1.5rem}.phones{grid-template-columns:repeat(2,minmax(0,19rem));background:var(--band);padding:2rem 2rem 0;justify-content:center;max-height:32rem;overflow:hidden}
+.camp{grid-template-columns:repeat(3,1fr)}.camp a{font-weight:600}
+img{display:block;width:100%;height:auto}.camp img{margin-bottom:.5rem}
 header .me{font-size:1.25rem;font-weight:600;margin:0 0 1rem}
 .work p{margin-top:.5rem;max-width:58ch}
 .q{display:grid;grid-template-columns:1.15fr 1fr;gap:3rem;padding:2.25rem 0}
@@ -48,7 +52,7 @@ dd i{display:block;height:1.6rem;background:var(--old);flex:none}
 dd b{font-weight:600;white-space:nowrap}
 .work{display:grid;grid-template-columns:1fr 1fr;gap:2rem 3rem;margin-top:2rem}
 footer{background:var(--ink);color:#fff;padding:2.5rem 0}footer a{color:#fff}
-@media(max-width:48rem){.p,.q,.work{grid-template-columns:1fr}.p{gap:1rem}.q{gap:1.25rem}header{padding:3rem 0 2.5rem}section{padding:3rem 0}}
+@media(max-width:48rem){.p,.q,.work{grid-template-columns:1fr}.p{gap:1rem}.camp{grid-template-columns:1fr}.phones{padding:1rem 1rem 0;gap:.75rem}.q{gap:1.25rem}header{padding:3rem 0 2.5rem}section{padding:3rem 0}}
 </style>
 </head>
 <body>
@@ -64,34 +68,39 @@ footer{background:var(--ink);color:#fff;padding:2.5rem 0}footer a{color:#fff}
 <p class="lead">I vibe-coded these with Claude, so my time went into the decisions.</p>
 <ul>
 <li class="p">
-  <div><h3>CNF agent app</h3><p>For my family's clearing and forwarding (CNF) agency and its clients</p><p class="status">Prototype and backend built</p></div>
+  <div><h3>CNF agent app</h3><p>For my family's clearing and forwarding (CNF) agency and its clients</p><p class="status">Prototype and backend built</p><p class="try"><a href="demos/cnf-agent-app.html">Try the app</a><br>All names and figures are made up.</p></div>
   <div><p class="prob">Every shipment passes through many steps, papers and people. When that lives on paper, only the person holding the file knows where it stands.</p>
   <h4>Key decisions</h4><ul class="dec"><li>One 10-stage path for every shipment, with a document checklist</li><li>Four views, so owners, managers, operators and clients each see only what they need</li><li>It tracks files but never submits them, because only a licensed agent can file through the official customs system</li><li>Every change is logged, because these files carry money and legal risk</li></ul>
   <h4>Why it matters</h4><p>Clients can check progress themselves, and an owner can see every open file without asking staff.</p></div>
+  <div class="phones"><img src="img/cnf-home.jpg" width="430" height="800" alt="Owner home screen with active files, team workload and alerts"><img src="img/cnf-files.jpg" width="430" height="800" alt="List of shipments with the stage each one has reached out of ten"></div>
 </li>
 <li class="p">
   <div><h3>Doctor-finding platform</h3><p>For patients in Bangladesh, a research project with my MIS team</p><p class="status">Clickable demo built, survey next</p></div>
   <div><p class="prob">Patients choose doctors on word of mouth, and may go back to the chamber just to show a test report.</p>
   <h4>Key decisions</h4><ul class="dec"><li>People try a demo before we ask what they think of the idea</li><li>Booking works by phone too, because many patients don't use apps</li><li>Only patients who visited a doctor can review them</li><li>A test report reaches the doctor only if the patient agrees</li></ul>
   <h4>Why it matters</h4><p>Fewer wasted trips for patients. The survey tests whether people would accept a platform like this.</p></div>
+  
 </li>
 <li class="p">
   <div><h3>Plate and my study apps</h3><p>For me: I juggle the GRE, French, research and coursework</p><p class="status">Study apps in use</p></div>
   <div><p class="prob">A to-do list shows what is left. It doesn't say what to do first, or admit when there is too much.</p>
   <h4>Key decisions</h4><ul class="dec"><li>Ranks each goal by its deadline and how far behind it is</li><li>Says so when my goals need more hours than I have, and offers to pause one</li><li>Questions I get wrong in my practice apps come back until I get them right</li></ul>
   <h4>Why it matters</h4><p>The same approach could work for any student preparing for several exams at once.</p></div>
+  
 </li>
 <li class="p">
-  <div><h3><a href="https://github.com/ahnafnafi/IPSCin3D">3D school campus</a></h3><p>For former students of Ispahani Public School and College, Chattogram</p><p class="status">Playable</p></div>
-  <div><p class="prob">Old students can't easily walk around their school again, so I rebuilt it as a place to explore in a browser.</p>
-  <h4>Key decisions</h4><ul class="dec"><li>Runs in a browser on a phone or computer, with nothing to install</li><li>Anonymous chat is next. It will block personal questions and let players report others</li></ul>
+  <div><h3>Walkable 3D campuses</h3><p>For people who miss their old school or university</p><p class="status">Playable now</p></div>
+  <div><p class="prob">You can't easily walk around your old campus again, so I rebuilt three of mine as places to explore: IBA, Ispahani Public School and College, and Faujdarhat Cadet College.</p>
+  <h4>Key decisions</h4><ul class="dec"><li>Runs in a browser, with nothing to install</li><li>A football tournament and a school-day game, so there is something to do as well as see</li><li>Anonymous chat is next. It will block personal questions and let players report others</li></ul>
   <h4>Why it matters</h4><p>Schools and universities could use the same idea for reunions and admissions tours.</p></div>
+  <div class="camp"><a href="demos/iba-campus.html"><img src="img/iba.jpg" width="900" height="560" alt="Entrance gate of IBA in 3D">Walk around IBA</a><a href="demos/ispahani-campus.html"><img src="img/ispahani.jpg" width="900" height="560" alt="Entrance gate of Ispahani in 3D">Walk around Ispahani</a><a href="demos/faujdarhat-campus.html"><img src="img/faujdarhat.jpg" width="900" height="560" alt="Entrance gate of Faujdarhat in 3D">Walk around Faujdarhat</a></div>
 </li>
 <li class="p">
   <div><h3>Paper Buddy</h3><p>For students reading difficult maths and finance papers</p><p class="status">Working app</p></div>
   <div><p class="prob">One line you can't follow can stop you reading the whole paper.</p>
   <h4>Key decisions</h4><ul class="dec"><li>Highlight a passage and get the notation, the intuition and the step explained</li><li>Switch between a plain and a rigorous explanation, then ask follow-up questions</li></ul>
   <h4>Why it matters</h4><p>Help appears next to the page, so the reader doesn't lose their place.</p></div>
+  
 </li>
 </ul>
 </div></section>

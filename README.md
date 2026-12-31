@@ -12,10 +12,10 @@ Vibe-coded with Claude.
 
 | Product | Who it's for | Where it stands |
 | --- | --- | --- |
-| CNF agent app | my family's clearing and forwarding (CNF) agency and its clients | Prototype and backend built |
+| [CNF agent app](https://ahnafnafi.github.io/ahnafnafi/demos/cnf-agent-app.html) | my family's clearing and forwarding (CNF) agency and its clients | Prototype and backend built |
 | Doctor-finding platform | patients in Bangladesh, a research project with my MIS team | Clickable demo built, survey next |
 | Plate and my study apps | me: I juggle the GRE, French, research and coursework | Study apps in use |
-| [3D school campus](https://github.com/ahnafnafi/IPSCin3D) | former students of Ispahani Public School and College, Chattogram | Playable |
+| Walkable 3D campuses | people who miss their old school or university | Playable now |
 | Paper Buddy | students reading difficult maths and finance papers | Working app |
 
 ## Eight business decisions, tested on data
