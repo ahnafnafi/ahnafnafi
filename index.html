@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ahnaf Nafi: products and data projects</title>
+<meta name="description" content="Products, coursework and data projects by Ahnaf Nafi, BBA student at IBA, University of Dhaka.">
+<style>
+@font-face{font-family:"Anek Latin";src:url(anek-latin.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap}
+:root{--ink:#0e3a40;--soft:#46666a;--ground:#fff;--band:#e4eeec;--old:#a3bbb8;--new:#f0a81c;--link:#0b5f6b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Anek Latin",system-ui,sans-serif;font-size:1.125rem;line-height:1.5;color:var(--ink);background:var(--ground)}
+.in{max-width:66rem;margin:0 auto;padding:0 1.5rem}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:3px}
+a:focus-visible{outline:3px solid var(--new);outline-offset:3px}
+header{background:var(--ink);color:#fff;padding:4.5rem 0 3.5rem}
+header a{color:#fff}
+h1{font-size:clamp(2.5rem,7vw,4.75rem);line-height:1;font-weight:650;font-stretch:80%;letter-spacing:-.015em;max-width:17ch}
+header p{max-width:56ch;margin-top:1.5rem;font-size:1.25rem}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;margin-top:1.75rem}
+section{padding:4rem 0}
+.band{background:var(--band)}
+h2{font-size:2.125rem;line-height:1.1;font-weight:650;font-stretch:85%;margin-bottom:.75rem}
+.lead{max-width:62ch;color:var(--soft)}
+h3{font-size:1.5rem;line-height:1.2;font-weight:600;font-stretch:88%}
+ul{list-style:none}
+.p{display:grid;grid-template-columns:1fr 1.7fr;gap:3rem;padding:2.5rem 0}
+.p+.p{border-top:1px solid #bfd1ce}
+.p h3{font-size:1.875rem;margin-bottom:.5rem}
+.p p{max-width:58ch}
+.status{display:inline-block;background:var(--new);padding:.15rem .6rem;margin-top:.75rem;font-size:1rem}
+.prob{font-size:1.25rem;line-height:1.4}
+h4{font-size:1.125rem;font-weight:600;margin:1.1rem 0 .3rem}
+.dec{list-style:disc;padding-left:1.2rem;max-width:60ch}.dec li{margin-bottom:.25rem}
+header .me{font-size:1.25rem;font-weight:600;margin:0 0 1rem}
+.work p{margin-top:.5rem;max-width:58ch}
+.q{display:grid;grid-template-columns:1.15fr 1fr;gap:3rem;padding:2.25rem 0}
+.q+.q{border-top:1px solid #bfd1ce}
+.q p{margin-top:.5rem;max-width:52ch}
+.kind{color:var(--soft);font-size:1rem}
+.q h3 a{color:var(--ink)}
+figcaption{color:var(--soft);font-size:1rem;margin-bottom:.5rem}
+dt{font-size:1rem;line-height:1.3}
+dd{display:flex;align-items:center;gap:.6rem;margin:.15rem 5.5rem .7rem 0}
+dd i{display:block;height:1.6rem;background:var(--old);flex:none}
+.new i{background:var(--new)}
+dd b{font-weight:600;white-space:nowrap}
+.work{display:grid;grid-template-columns:1fr 1fr;gap:2rem 3rem;margin-top:2rem}
+footer{background:var(--ink);color:#fff;padding:2.5rem 0}footer a{color:#fff}
+@media(max-width:48rem){.p,.q,.work{grid-template-columns:1fr}.p{gap:1rem}.q{gap:1.25rem}header{padding:3rem 0 2.5rem}section{padding:3rem 0}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<p class="me">Ahnaf Nafi</p>
+<h1>I turn everyday problems into products people can try</h1>
+<p>I find the problem, decide what the product should and shouldn't do, then build it until someone can use it. I'm a BBA student at IBA, University of Dhaka, with a major in Finance and a minor in Data Science.</p>
+<nav aria-label="Contact"><a href="https://github.com/ahnafnafi">GitHub</a><a href="mailto:ahnafnafi969@gmail.com">ahnafnafi969@gmail.com</a></nav>
+</div></header>
+<main>
+<section><div class="in">
+<h2>Products</h2>
+<p class="lead">I vibe-coded these with Claude, so my time went into the decisions.</p>
+<ul>
+<li class="p">
+  <div><h3>CNF agent app</h3><p>For my family's clearing and forwarding (CNF) agency and its clients</p><p class="status">Prototype and backend built</p></div>
+  <div><p class="prob">Every shipment passes through many steps, papers and people. When that lives on paper, only the person holding the file knows where it stands.</p>
+  <h4>Key decisions</h4><ul class="dec"><li>One 10-stage path for every shipment, with a document checklist</li><li>Four views, so owners, managers, operators and clients each see only what they need</li><li>It tracks files but never submits them, because only a licensed agent can file through the official customs system</li><li>Every change is logged, because these files carry money and legal risk</li></ul>
+  <h4>Why it matters</h4><p>Clients can check progress themselves, and an owner can see every open file without asking staff.</p></div>
+</li>
+<li class="p">
+  <div><h3>Doctor-finding platform</h3><p>For patients in Bangladesh, a research project with my MIS team</p><p class="status">Clickable demo built, survey next</p></div>
+  <div><p class="prob">Patients choose doctors on word of mouth, and may go back to the chamber just to show a test report.</p>
+  <h4>Key decisions</h4><ul class="dec"><li>People try a demo before we ask what they think of the idea</li><li>Booking works by phone too, because many patients don't use apps</li><li>Only patients who visited a doctor can review them</li><li>A test report reaches the doctor only if the patient agrees</li></ul>
+  <h4>Why it matters</h4><p>Fewer wasted trips for patients. The survey tests whether people would accept a platform like this.</p></div>
+</li>
+<li class="p">
+  <div><h3>Plate and my study apps</h3><p>For me: I juggle the GRE, French, research and coursework</p><p class="status">Study apps in use</p></div>
+  <div><p class="prob">A to-do list shows what is left. It doesn't say what to do first, or admit when there is too much.</p>
+  <h4>Key decisions</h4><ul class="dec"><li>Ranks each goal by its deadline and how far behind it is</li><li>Says so when my goals need more hours than I have, and offers to pause one</li><li>Questions I get wrong in my practice apps come back until I get them right</li></ul>
+  <h4>Why it matters</h4><p>The same approach could work for any student preparing for several exams at once.</p></div>
+</li>
+<li class="p">
+  <div><h3><a href="https://github.com/ahnafnafi/IPSCin3D">3D school campus</a></h3><p>For former students of Ispahani Public School and College, Chattogram</p><p class="status">Playable</p></div>
+  <div><p class="prob">Old students can't easily walk around their school again, so I rebuilt it as a place to explore in a browser.</p>
+  <h4>Key decisions</h4><ul class="dec"><li>Runs in a browser on a phone or computer, with nothing to install</li><li>Anonymous chat is next. It will block personal questions and let players report others</li></ul>
+  <h4>Why it matters</h4><p>Schools and universities could use the same idea for reunions and admissions tours.</p></div>
+</li>
+<li class="p">
+  <div><h3>Paper Buddy</h3><p>For students reading difficult maths and finance papers</p><p class="status">Working app</p></div>
+  <div><p class="prob">One line you can't follow can stop you reading the whole paper.</p>
+  <h4>Key decisions</h4><ul class="dec"><li>Highlight a passage and get the notation, the intuition and the step explained</li><li>Switch between a plain and a rigorous explanation, then ask follow-up questions</li></ul>
+  <h4>Why it matters</h4><p>Help appears next to the page, so the reader doesn't lose their place.</p></div>
+</li>
+</ul>
+</div></section>
+<section class="band"><div class="in">
+<h2>Eight business decisions, tested on data</h2>
+<p class="lead">Each one starts from a decision someone has to make, uses public data, and links to the code and its limits.</p>
+<ul>
+<li class="q">
+  <div class="say">
+    <h3><a href="https://github.com/ahnafnafi/agent-approval-gate">What may an AI agent do on its own?</a></h3>
+    <p>A rule-based gate lets safe actions run, sends risky ones to a person and refuses the rest. The same author wrote the rules and the test cases, so the score shows it works as intended, not that it is safe in the real world.</p>
+    <p class="kind">AI product and safety</p>
+  </div>
+  <figure>
+    <figcaption>Test cases handled correctly</figcaption>
+    <dl>
+      <div class="bar"><dt>Spending limit only</dt><dd><i style="width:37.5%"></i><b>15 of 40</b></dd></div>
+      <div class="bar new"><dt>This gate</dt><dd><i style="width:100.0%"></i><b>40 of 40</b></dd></div>
+    </dl>
+  </figure>
+</li>
+<li class="q">
+  <div class="say">
+    <h3><a href="https://github.com/ahnafnafi/garment-productivity">Can a model beat a garment factory's own targets?</a></h3>
+    <p>No. It is a tie, and the records themselves look doubtful: 56% of sewing records sit almost exactly on target.</p>
+    <p class="kind">Model evaluation</p>
+  </div>
+  <figure>
+    <figcaption>Average error, lower is better</figcaption>
+    <dl>
+      <div class="bar"><dt>Factory's target</dt><dd><i style="width:100.0%"></i><b>8.7 points</b></dd></div>
+      <div class="bar new"><dt>Best model</dt><dd><i style="width:98.9%"></i><b>8.6 points</b></dd></div>
+    </dl>
+  </figure>
+</li>
+<li class="q">
+  <div class="say">
+    <h3><a href="https://github.com/ahnafnafi/retail-sql-analytics">Which customers matter, and do they come back?</a></h3>
+    <p>One in ten customers brings in most of the money. One in five new customers orders again the next month, and 62% return within six months.</p>
+    <p class="kind">SQL</p>
+  </div>
+  <figure>
+    <figcaption>The top tenth of customers</figcaption>
+    <dl>
+      <div class="bar"><dt>Share of customers</dt><dd><i style="width:16.7%"></i><b>10%</b></dd></div>
+      <div class="bar new"><dt>Share of revenue</dt><dd><i style="width:100.0%"></i><b>60%</b></dd></div>
+    </dl>
+  </figure>
+</li>
+<li class="q">
+  <div class="say">
+    <h3><a href="https://github.com/ahnafnafi/job-training-impact">Can we measure impact without an experiment?</a></h3>
+    <p>Careful methods landed near the true result of a real trial. A placebo test then failed, so part of that was luck.</p>
+    <p class="kind">Causal inference</p>
+  </div>
+  <figure>
+    <figcaption>Extra yearly earnings from job training</figcaption>
+    <dl>
+      <div class="bar"><dt>Real trial</dt><dd><i style="width:100.0%"></i><b>$1,794</b></dd></div>
+      <div class="bar new"><dt>Closest estimate without it</dt><dd><i style="width:85.8%"></i><b>$1,539</b></dd></div>
+    </dl>
+  </figure>
+</li>
+<li class="q">
+  <div class="say">
+    <h3><a href="https://github.com/ahnafnafi/hospital-readmission-risk">Who will be back in hospital within 30 days?</a></h3>
+    <p>The model helps a nurse choose who to phone. It cannot say who will return, and it is weakest for the oldest patients.</p>
+    <p class="kind">Healthcare</p>
+  </div>
+  <figure>
+    <figcaption>Readmissions reached with calls to 10% of patients</figcaption>
+    <dl>
+      <div class="bar"><dt>Calling at random</dt><dd><i style="width:41.7%"></i><b>10%</b></dd></div>
+      <div class="bar new"><dt>Calling the model's list</dt><dd><i style="width:100.0%"></i><b>24%</b></dd></div>
+    </dl>
+  </figure>
+</li>
+<li class="q">
+  <div class="say">
+    <h3><a href="https://github.com/ahnafnafi/medicine-demand-forecast">Which medicine forecast should a pharmacy trust?</a></h3>
+    <p>An average of three models, though the gain is modest. In a stock simulation, a seasonal model met the same demand with 5 to 7% less left on the shelf.</p>
+    <p class="kind">Forecasting</p>
+  </div>
+  <figure>
+    <figcaption>Forecast error, lower is better</figcaption>
+    <dl>
+      <div class="bar"><dt>8-week average</dt><dd><i style="width:100.0%"></i><b>29%</b></dd></div>
+      <div class="bar new"><dt>Three models averaged</dt><dd><i style="width:89.7%"></i><b>26%</b></dd></div>
+    </dl>
+  </figure>
+</li>
+<li class="q">
+  <div class="say">
+    <h3><a href="https://github.com/ahnafnafi/machine-failure-planning">Service machines on a schedule, or when they show wear?</a></h3>
+    <p>When they show wear. This uses NASA's simulated engines and assumes a breakdown costs five times a planned service.</p>
+    <p class="kind">Predictive maintenance</p>
+  </div>
+  <figure>
+    <figcaption>Cost per 1,000 cycles, lower is better</figcaption>
+    <dl>
+      <div class="bar"><dt>Fixed schedule</dt><dd><i style="width:100.0%"></i><b>8.3</b></dd></div>
+      <div class="bar new"><dt>Sensor rule</dt><dd><i style="width:63.9%"></i><b>5.3</b></dd></div>
+    </dl>
+  </figure>
+</li>
+<li class="q">
+  <div class="say">
+    <h3><a href="https://github.com/ahnafnafi/delivery-route-optimizer">How should vans reach 100 customers on time?</a></h3>
+    <p>A 20-second search cuts most of the waste and gets within 1.4% of the best published answer for this benchmark.</p>
+    <p class="kind">Optimisation</p>
+  </div>
+  <figure>
+    <figcaption>Distance driven, lower is better</figcaption>
+    <dl>
+      <div class="bar"><dt>Nearest stop first</dt><dd><i style="width:100.0%"></i><b>1,392</b></dd></div>
+      <div class="bar new"><dt>Improved routes</dt><dd><i style="width:56.5%"></i><b>787</b></dd></div>
+    </dl>
+  </figure>
+</li>
+</ul>
+</div></section>
+<section><div class="in">
+<h2>Coursework and research</h2>
+<ul class="work">
+<li><h3>Loan default model</h3><p>A logistic regression on public credit-risk data, with an AUC of 0.866. I set the decision cutoff at 0.65 instead of the default 0.5.</p></li>
+<li><h3>Six models on workplace absence</h3><p>A comparison from logistic regression to gradient boosting, tuned with cross-validated grid search.</p></li>
+<li><h3>Is education becoming a commodity?</h3><p>A survey of 53 people on 21 attitude questions, analysed in Python with Mann-Whitney U tests and regression.</p></li>
+<li><h3>Research assistant</h3><p>I review a faculty member's manuscript for errors and shortlist journals for it.</p></li>
+</ul>
+</div></section>
+</main>
+<footer><div class="in"><a href="mailto:ahnafnafi969@gmail.com">Email me</a> about a role or a project.</div></footer>
+</body></html>
