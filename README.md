@@ -16,7 +16,6 @@ Vibe-coded with Claude.
 | Doctor-finding platform | patients in Bangladesh, a research project with my MIS team | Clickable demo built, survey next |
 | Plate and my study apps | me: I juggle the GRE, French, research and coursework | Study apps in use |
 | Walkable 3D campuses | people who miss their old school or university | Playable now |
-| Paper Buddy | students reading difficult maths and finance papers | Working app |
 
 ## Eight business decisions, tested on data
 
