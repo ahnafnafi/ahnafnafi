@@ -2,7 +2,7 @@
 
 I turn everyday problems into products people can try, and use data to check whether they work.
 
-BBA student at IBA, University of Dhaka (major in Finance, minor in Data Science).
+BBA student at IBA, University of Dhaka, completing my 6th semester.
 
 **Hiring for product?** Start with [AI product management](#ai-product-management). **Hiring for data?** Start with [data science](#data-science). Or see it all on [my website](https://ahnafnafi.github.io/ahnafnafi/).
 
