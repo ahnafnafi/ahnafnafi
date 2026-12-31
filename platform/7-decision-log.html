@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Decision log | Ahnaf Nafi</title><meta name="description" content="What did we decide, and what would change it?"><style>@font-face{font-family:"Anek Latin";src:url(../anek-latin.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap}
+:root{--ink:#0e3a40;--soft:#46666a;--band:#e4eeec;--line:#bfd1ce;--new:#f0a81c;--link:#0b5f6b;--run:#17724a;--ask:#f0a81c;--no:#a5281f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Anek Latin",system-ui,sans-serif;font-size:1.125rem;line-height:1.5;color:var(--ink);background:#fff}
+.in{max-width:66rem;margin:0 auto;padding:0 1.5rem}
+a{color:var(--link);text-underline-offset:.18em}a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--new);outline-offset:3px}
+header{background:var(--ink);color:#fff;padding:2rem 0 2.75rem}header a{color:#fff}
+h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.05;font-weight:650;font-stretch:80%;max-width:24ch;margin-top:1.75rem}
+header p{max-width:60ch;margin-top:1rem;font-size:1.25rem}
+section{padding:3.25rem 0}.band{background:var(--band)}
+h2{font-size:2rem;line-height:1.1;font-weight:650;font-stretch:85%;margin-bottom:.6rem}
+h3{font-size:1.35rem;line-height:1.2;font-weight:600;font-stretch:90%}
+.lead{max-width:62ch;color:var(--soft)}
+button,select,input{font:inherit;color:inherit}
+main.in{padding:2.5rem 1.5rem 4rem}.doc{max-width:48rem}.doc h2{font-size:1.6rem;margin:2.2rem 0 .6rem}.doc p,.doc ul,.doc ol{margin-bottom:.9rem;max-width:66ch}.doc ul,.doc ol{padding-left:1.3rem}.doc li{margin-bottom:.35rem}
+.t{overflow-x:auto;margin:1rem 0 1.4rem}table{border-collapse:collapse;width:100%;min-width:34rem;font-size:1.05rem;line-height:1.4}th,td{text-align:left;vertical-align:top;padding:.6rem .9rem .6rem 0;border-bottom:1px solid var(--line)}th{border-bottom:2px solid var(--ink);font-weight:600}
+.pn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1.25rem}</style></head><body><header><div class="in"><a href="./">Agent platform</a><h1>Decision log</h1><p>What did we decide, and what would change it?</p></div></header><main class="in"><div class="doc"><p><em>Short records, so that someone who was not in the room can see what was decided, why, and what would change it.</em></p>
+<h2>1. The approval engine uses rules, not AI</h2>
+<ul>
+<li><strong>Instead of:</strong> asking a second AI to judge risk.</li>
+<li><strong>Why:</strong> rules can be read, tested and signed by a client. An AI judge can be persuaded by a note saying "already approved".</li>
+<li><strong>What we give up:</strong> rules miss risks nobody thought of.</li>
+<li><strong>Look again if:</strong> more than 1 in 100 reversed actions had passed every rule.</li>
+</ul>
+<h2>2. The engine ignores prices sent by the agent</h2>
+<ul>
+<li><strong>Instead of:</strong> trusting the agent and checking samples.</li>
+<li><strong>Why:</strong> when I switched this protection off, 3 of 36 risky test actions ran alone.</li>
+<li><strong>What we give up:</strong> it only works if the client's records are kept up to date, so old records go to a person.</li>
+<li><strong>Look again if:</strong> old records cause more than 1 in 5 requests to a person.</li>
+</ul>
+<h2>3. Each client gets settings, not its own code</h2>
+<ul>
+<li><strong>Instead of:</strong> a separate version for each client.</li>
+<li><strong>Why:</strong> four businesses worked with no change to the engine.</li>
+<li><strong>What we give up:</strong> some requests will be refused or delayed.</li>
+<li><strong>Look again if:</strong> two clients in a row need changes to the engine.</li>
+</ul>
+<h2>4. Holding is automatic, releasing is not</h2>
+<ul>
+<li><strong>Instead of:</strong> treating both the same way.</li>
+<li><strong>Why:</strong> stopping something is cheap to undo. Shipping a bad medicine is not.</li>
+<li><strong>What we give up:</strong> some goods wait longer for a person.</li>
+<li><strong>Look again if:</strong> waiting causes more harm than the holds prevent.</li>
+</ul>
+<h2>5. Do not release yet</h2>
+<ul>
+<li><strong>Instead of:</strong> launching because every test passed.</li>
+<li><strong>Why:</strong> the same person wrote the rules and the tests.</li>
+<li><strong>What we give up:</strong> at least four weeks.</li>
+<li><strong>Look again when:</strong> outsiders have written 300 cases and shadow mode is finished.</li>
+</ul></div><nav class="pn" aria-label="More documents"><span>Previous: <a href="6-outcome-metrics.html">Outcome metrics</a></span><span>Next: <a href="./">Back to the live demo</a></span></nav></main></body></html>

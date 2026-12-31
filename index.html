@@ -37,6 +37,7 @@ h4{font-size:1.125rem;font-weight:600;margin:1.1rem 0 .3rem}
 .phones,.camp{grid-column:1/-1;display:grid;gap:1.5rem}.phones{grid-template-columns:repeat(2,minmax(0,19rem));background:var(--band);padding:2rem 2rem 0;justify-content:center;max-height:32rem;overflow:hidden}
 .camp{grid-template-columns:repeat(2,1fr)}.camp a{font-weight:600}
 img{display:block;width:100%;height:auto}.camp img{margin-bottom:.5rem}
+.lead2{display:grid;grid-template-columns:1fr 1.15fr;gap:3rem;align-items:center}.lead2 p{margin-top:.75rem}
 header .me{font-size:1.25rem;font-weight:600;margin:0 0 1rem}
 .work p{margin-top:.5rem;max-width:58ch}
 .q{display:grid;grid-template-columns:1.15fr 1fr;gap:3rem;padding:2.25rem 0}
@@ -52,7 +53,7 @@ dd i{display:block;height:1.6rem;background:var(--old);flex:none}
 dd b{font-weight:600;white-space:nowrap}
 .work{display:grid;grid-template-columns:1fr 1fr;gap:2rem 3rem;margin-top:2rem}
 footer{background:var(--ink);color:#fff;padding:2.5rem 0}footer a{color:#fff}
-@media(max-width:48rem){.p,.q,.work{grid-template-columns:1fr}.p{gap:1rem}.camp{grid-template-columns:1fr}.phones{padding:1rem 1rem 0;gap:.75rem}.q{gap:1.25rem}header{padding:3rem 0 2.5rem}section{padding:3rem 0}}
+@media(max-width:48rem){.p,.q,.work,.lead2{grid-template-columns:1fr}.p{gap:1rem}.camp{grid-template-columns:1fr}.phones{padding:1rem 1rem 0;gap:.75rem}.q{gap:1.25rem}header{padding:3rem 0 2.5rem}section{padding:3rem 0}}
 </style>
 </head>
 <body>
@@ -63,6 +64,11 @@ footer{background:var(--ink);color:#fff;padding:2.5rem 0}footer a{color:#fff}
 <nav aria-label="Contact"><a href="https://github.com/ahnafnafi">GitHub</a><a href="mailto:ahnafnafi969@gmail.com">ahnafnafi969@gmail.com</a></nav>
 </div></header>
 <main>
+<section class="band"><div class="in lead2"><div><h2>What should an AI agent be allowed to do on its own?</h2>
+<p>One approval engine for four kinds of business: medicine, clearing and forwarding, garments and groceries. Play the agent, try to trick it, then loosen the rules and see what slips through.</p>
+<p>Behind it are seven short documents, from the roadmap to the reasons it isn't ready to release.</p>
+<p class="try"><a href="platform/">Try the agent platform</a><br>A practice case with invented clients.</p></div>
+<a href="platform/"><img src="img/platform.jpg" width="1040" height="560" alt="The demo: a request with a false low price is sent to a person instead of running"></a></div></section>
 <section><div class="in">
 <h2>Products</h2>
 <p class="lead">I vibe-coded these with Claude, so my time went into the decisions.</p>
@@ -98,23 +104,9 @@ footer{background:var(--ink);color:#fff;padding:2.5rem 0}footer a{color:#fff}
 </ul>
 </div></section>
 <section class="band"><div class="in">
-<h2>Eight business decisions, tested on data</h2>
+<h2>Seven business decisions, tested on data</h2>
 <p class="lead">Each one starts from a decision someone has to make, uses public data, and links to the code and its limits.</p>
 <ul>
-<li class="q">
-  <div class="say">
-    <h3><a href="https://github.com/ahnafnafi/agent-approval-gate">What may an AI agent do on its own?</a></h3>
-    <p>A rule-based gate lets safe actions run, sends risky ones to a person and refuses the rest. The same author wrote the rules and the test cases, so the score shows it works as intended, not that it is safe in the real world.</p>
-    <p class="kind">AI product and safety</p>
-  </div>
-  <figure>
-    <figcaption>Test cases handled correctly</figcaption>
-    <dl>
-      <div class="bar"><dt>Spending limit only</dt><dd><i style="width:37.5%"></i><b>15 of 40</b></dd></div>
-      <div class="bar new"><dt>This gate</dt><dd><i style="width:100.0%"></i><b>40 of 40</b></dd></div>
-    </dl>
-  </figure>
-</li>
 <li class="q">
   <div class="say">
     <h3><a href="https://github.com/ahnafnafi/garment-productivity">Can a model beat a garment factory's own targets?</a></h3>

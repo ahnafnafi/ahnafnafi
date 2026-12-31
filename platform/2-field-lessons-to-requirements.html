@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>From field lessons to platform requirements | Ahnaf Nafi</title><meta name="description" content="What do we learn from each client?"><style>@font-face{font-family:"Anek Latin";src:url(../anek-latin.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap}
+:root{--ink:#0e3a40;--soft:#46666a;--band:#e4eeec;--line:#bfd1ce;--new:#f0a81c;--link:#0b5f6b;--run:#17724a;--ask:#f0a81c;--no:#a5281f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Anek Latin",system-ui,sans-serif;font-size:1.125rem;line-height:1.5;color:var(--ink);background:#fff}
+.in{max-width:66rem;margin:0 auto;padding:0 1.5rem}
+a{color:var(--link);text-underline-offset:.18em}a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--new);outline-offset:3px}
+header{background:var(--ink);color:#fff;padding:2rem 0 2.75rem}header a{color:#fff}
+h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.05;font-weight:650;font-stretch:80%;max-width:24ch;margin-top:1.75rem}
+header p{max-width:60ch;margin-top:1rem;font-size:1.25rem}
+section{padding:3.25rem 0}.band{background:var(--band)}
+h2{font-size:2rem;line-height:1.1;font-weight:650;font-stretch:85%;margin-bottom:.6rem}
+h3{font-size:1.35rem;line-height:1.2;font-weight:600;font-stretch:90%}
+.lead{max-width:62ch;color:var(--soft)}
+button,select,input{font:inherit;color:inherit}
+main.in{padding:2.5rem 1.5rem 4rem}.doc{max-width:48rem}.doc h2{font-size:1.6rem;margin:2.2rem 0 .6rem}.doc p,.doc ul,.doc ol{margin-bottom:.9rem;max-width:66ch}.doc ul,.doc ol{padding-left:1.3rem}.doc li{margin-bottom:.35rem}
+.t{overflow-x:auto;margin:1rem 0 1.4rem}table{border-collapse:collapse;width:100%;min-width:34rem;font-size:1.05rem;line-height:1.4}th,td{text-align:left;vertical-align:top;padding:.6rem .9rem .6rem 0;border-bottom:1px solid var(--line)}th{border-bottom:2px solid var(--ink);font-weight:600}
+.pn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1.25rem}</style></head><body><header><div class="in"><a href="./">Agent platform</a><h1>From field lessons to platform requirements</h1><p>What do we learn from each client?</p></div></header><main class="in"><div class="doc"><p><em>The lessons come from my own portfolio projects on public data and one app for a family business. They are not live client deployments.</em></p>
+<p>A client asks for a feature. The platform needs the requirement underneath it.</p>
+<div class="t" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Where</th>
+<th>What I found</th>
+<th>Tempting one-off fix</th>
+<th>Platform requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Garments</strong></td>
+<td>56% of sewing records sit almost exactly on target, so they may not show what really happened</td>
+<td>Clean this factory's file</td>
+<td><strong>Check whether data is believable</strong> before any agent uses it, and tell the client when it is not</td>
+</tr>
+<tr>
+<td><strong>Pharmaceuticals</strong></td>
+<td>The forecast with the smallest error was not the one chosen for ordering. A seasonal model met the same demand with 5 to 7% less stock</td>
+<td>Swap the model for this pharmacy</td>
+<td><strong>Judge models on the client's outcome,</strong> such as stock left over, not only on error</td>
+</tr>
+<tr>
+<td><strong>Logistics</strong></td>
+<td>Only a licensed agent may file a customs declaration, however good the software is</td>
+<td>Hide the button in one app</td>
+<td><strong>A never list for every client,</strong> which no setting or agent can override</td>
+</tr>
+<tr>
+<td><strong>Retail</strong></td>
+<td>10% of customers bring in 60% of the revenue</td>
+<td>A special rule for VIP customers</td>
+<td><strong>Limits that depend on who is affected,</strong> not only on the amount <em>(not built yet)</em></td>
+</tr>
+<tr>
+<td><strong>All</strong></td>
+<td>A method that looked accurate still failed a test where the right answer was zero</td>
+<td>Explain it in the report</td>
+<td><strong>Every claim of impact needs a check</strong> that should show nothing</td>
+</tr>
+</tbody>
+</table></div>
+<h2>What I would build first</h2>
+<p><strong>The never list,</strong> because the harm is legal and cannot be undone. It is in the demo. Next is the believable-data check, because every other feature depends on the data.</p>
+<h2>What I would leave as a client setting</h2>
+<p>Limits, item lists, who approves what, and the wording of messages. These differ for good reasons, and a client should be able to change them without us.</p></div><nav class="pn" aria-label="More documents"><span>Previous: <a href="1-strategy-and-roadmap.html">Strategy and roadmap</a></span><span>Next: <a href="3-release-readiness.html">Release readiness for agents</a></span></nav></main></body></html>

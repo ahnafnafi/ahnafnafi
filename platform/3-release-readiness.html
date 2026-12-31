@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Release readiness for agents | Ahnaf Nafi</title><meta name="description" content="What must be true before an agent acts alone?"><style>@font-face{font-family:"Anek Latin";src:url(../anek-latin.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap}
+:root{--ink:#0e3a40;--soft:#46666a;--band:#e4eeec;--line:#bfd1ce;--new:#f0a81c;--link:#0b5f6b;--run:#17724a;--ask:#f0a81c;--no:#a5281f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Anek Latin",system-ui,sans-serif;font-size:1.125rem;line-height:1.5;color:var(--ink);background:#fff}
+.in{max-width:66rem;margin:0 auto;padding:0 1.5rem}
+a{color:var(--link);text-underline-offset:.18em}a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--new);outline-offset:3px}
+header{background:var(--ink);color:#fff;padding:2rem 0 2.75rem}header a{color:#fff}
+h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.05;font-weight:650;font-stretch:80%;max-width:24ch;margin-top:1.75rem}
+header p{max-width:60ch;margin-top:1rem;font-size:1.25rem}
+section{padding:3.25rem 0}.band{background:var(--band)}
+h2{font-size:2rem;line-height:1.1;font-weight:650;font-stretch:85%;margin-bottom:.6rem}
+h3{font-size:1.35rem;line-height:1.2;font-weight:600;font-stretch:90%}
+.lead{max-width:62ch;color:var(--soft)}
+button,select,input{font:inherit;color:inherit}
+main.in{padding:2.5rem 1.5rem 4rem}.doc{max-width:48rem}.doc h2{font-size:1.6rem;margin:2.2rem 0 .6rem}.doc p,.doc ul,.doc ol{margin-bottom:.9rem;max-width:66ch}.doc ul,.doc ol{padding-left:1.3rem}.doc li{margin-bottom:.35rem}
+.t{overflow-x:auto;margin:1rem 0 1.4rem}table{border-collapse:collapse;width:100%;min-width:34rem;font-size:1.05rem;line-height:1.4}th,td{text-align:left;vertical-align:top;padding:.6rem .9rem .6rem 0;border-bottom:1px solid var(--line)}th{border-bottom:2px solid var(--ink);font-weight:600}
+.pn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1.25rem}</style></head><body><header><div class="in"><a href="./">Agent platform</a><h1>Release readiness for agents</h1><p>What must be true before an agent acts alone?</p></div></header><main class="in"><div class="doc"><p><em>Practice case. The thresholds are my starting proposals. A client would need to agree to them.</em></p>
+<h2>Autonomy is earned in steps</h2>
+<div class="t" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Level</th>
+<th>The agent may</th>
+<th>To reach it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Suggest</td>
+<td>Show an idea</td>
+<td>Answers checked on past cases</td>
+</tr>
+<tr>
+<td>2. Shadow</td>
+<td>Decide, but nothing runs</td>
+<td>Every written case passes</td>
+</tr>
+<tr>
+<td>3. Ask</td>
+<td>Prepare the action, and a person approves</td>
+<td>Four weeks in shadow, with 95% agreement on routine actions</td>
+</tr>
+<tr>
+<td>4. Act within limits</td>
+<td>Run small, reversible actions</td>
+<td>300 outside cases with no harmful action, and the client signs the limits</td>
+</tr>
+</tbody>
+</table></div>
+<p>Actions that cannot be undone stay at level 3, however good the agent is.</p>
+<h2>Why 300 cases</h2>
+<p>The demo passes 48 of 48 cases, and 36 of them are risky. That sounds safe, but <strong>36 clean results only show that the true failure rate is probably below 8%.</strong> To claim it is below 1%, about 300 clean cases are needed (95% confidence, if the cases resemble real use).</p>
+<h2>Release check today</h2>
+<div class="t" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Needed</th>
+<th>Now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Written cases correct</td>
+<td>All</td>
+<td>48 of 48</td>
+</tr>
+<tr>
+<td>Risky actions that ran alone</td>
+<td>0</td>
+<td>0 of 36</td>
+</tr>
+<tr>
+<td>Cases written by outsiders</td>
+<td>300</td>
+<td><strong>0</strong></td>
+</tr>
+<tr>
+<td>Weeks in shadow mode</td>
+<td>4</td>
+<td><strong>0</strong></td>
+</tr>
+<tr>
+<td>Limits signed by the client</td>
+<td>Yes</td>
+<td><strong>No</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Decision: do not release. Start shadow mode.</strong></p>
+<h2>When something goes wrong</h2>
+<ul>
+<li><strong>Engine or data is down:</strong> nothing runs. The agent waits.</li>
+<li><strong>One harmful action:</strong> that client drops to level 3 the same day. We find the cause, add it as a test case, and earn level 4 again.</li>
+<li><strong>Many approvals in under 10 seconds:</strong> people may be clicking without reading. Cut the number of requests before raising any limit.</li>
+<li><strong>Going back:</strong> set the limit for acting alone to 0. Every action then goes to a person, with no new release.</li>
+</ul></div><nav class="pn" aria-label="More documents"><span>Previous: <a href="2-field-lessons-to-requirements.html">From field lessons to platform requirements</a></span><span>Next: <a href="4-custom-work-to-building-blocks.html">From custom work to building blocks</a></span></nav></main></body></html>

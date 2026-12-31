@@ -6,6 +6,10 @@ BBA student at IBA, University of Dhaka (major in Finance, minor in Data Science
 
 **[See the full story behind each product](https://ahnafnafi.github.io/ahnafnafi/)**
 
+## What should an AI agent be allowed to do on its own?
+
+**[Try the agent platform](https://ahnafnafi.github.io/ahnafnafi/platform/)**: one approval engine for four kinds of business, with the roadmap, release rules, metrics and decisions behind it. A practice case with invented clients. [Code and tests](https://github.com/ahnafnafi/agent-approval-gate).
+
 ## Products
 
 Vibe-coded with Claude.
@@ -17,11 +21,10 @@ Vibe-coded with Claude.
 | Plate and my study apps | me: I juggle the GRE, French, research and coursework | Study apps in use |
 | Walkable 3D campuses | people who miss their old school or university | Playable now |
 
-## Eight business decisions, tested on data
+## Seven business decisions, tested on data
 
 | Question | Type of work | Result |
 | --- | --- | --- |
-| [What may an AI agent do on its own?](https://github.com/ahnafnafi/agent-approval-gate) | AI product and safety | This gate: 40 of 40. Spending limit only: 15 of 40. |
 | [Can a model beat a garment factory's own targets?](https://github.com/ahnafnafi/garment-productivity) | Model evaluation | Best model: 8.6 points. Factory's target: 8.7 points. |
 | [Which customers matter, and do they come back?](https://github.com/ahnafnafi/retail-sql-analytics) | SQL | Share of revenue: 60%. Share of customers: 10%. |
 | [Can we measure impact without an experiment?](https://github.com/ahnafnafi/job-training-impact) | Causal inference | Closest estimate without it: $1,539. Real trial: $1,794. |

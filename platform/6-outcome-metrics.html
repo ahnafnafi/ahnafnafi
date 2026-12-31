@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Outcome metrics | Ahnaf Nafi</title><meta name="description" content="How do we know the client is better off?"><style>@font-face{font-family:"Anek Latin";src:url(../anek-latin.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap}
+:root{--ink:#0e3a40;--soft:#46666a;--band:#e4eeec;--line:#bfd1ce;--new:#f0a81c;--link:#0b5f6b;--run:#17724a;--ask:#f0a81c;--no:#a5281f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Anek Latin",system-ui,sans-serif;font-size:1.125rem;line-height:1.5;color:var(--ink);background:#fff}
+.in{max-width:66rem;margin:0 auto;padding:0 1.5rem}
+a{color:var(--link);text-underline-offset:.18em}a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--new);outline-offset:3px}
+header{background:var(--ink);color:#fff;padding:2rem 0 2.75rem}header a{color:#fff}
+h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.05;font-weight:650;font-stretch:80%;max-width:24ch;margin-top:1.75rem}
+header p{max-width:60ch;margin-top:1rem;font-size:1.25rem}
+section{padding:3.25rem 0}.band{background:var(--band)}
+h2{font-size:2rem;line-height:1.1;font-weight:650;font-stretch:85%;margin-bottom:.6rem}
+h3{font-size:1.35rem;line-height:1.2;font-weight:600;font-stretch:90%}
+.lead{max-width:62ch;color:var(--soft)}
+button,select,input{font:inherit;color:inherit}
+main.in{padding:2.5rem 1.5rem 4rem}.doc{max-width:48rem}.doc h2{font-size:1.6rem;margin:2.2rem 0 .6rem}.doc p,.doc ul,.doc ol{margin-bottom:.9rem;max-width:66ch}.doc ul,.doc ol{padding-left:1.3rem}.doc li{margin-bottom:.35rem}
+.t{overflow-x:auto;margin:1rem 0 1.4rem}table{border-collapse:collapse;width:100%;min-width:34rem;font-size:1.05rem;line-height:1.4}th,td{text-align:left;vertical-align:top;padding:.6rem .9rem .6rem 0;border-bottom:1px solid var(--line)}th{border-bottom:2px solid var(--ink);font-weight:600}
+.pn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1.25rem}</style></head><body><header><div class="in"><a href="./">Agent platform</a><h1>Outcome metrics</h1><p>How do we know the client is better off?</p></div></header><main class="in"><div class="doc"><p><em>Practice case. The targets are proposals, to be set with each client.</em></p>
+<h2>One main number</h2>
+<p><strong>Agent actions finished without a person and not reversed within seven days, as a share of all actions.</strong></p>
+<p>Counting only automation would reward a careless agent. Counting only safety would reward an agent that does nothing.</p>
+<h2>What the client actually cares about</h2>
+<div class="t" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Client</th>
+<th>Outcome</th>
+<th>Must not get worse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Medicine distributor</td>
+<td>Days out of stock</td>
+<td>Expired stock</td>
+</tr>
+<tr>
+<td>Clearing and forwarding agency</td>
+<td>Days from arrival to delivery</td>
+<td>Penalties and demurrage</td>
+</tr>
+<tr>
+<td>Garment factory</td>
+<td>Hours lost waiting for trims</td>
+<td>Rejected pieces</td>
+</tr>
+<tr>
+<td>Grocery chain</td>
+<td>Empty shelves</td>
+<td>Food thrown away</td>
+</tr>
+</tbody>
+</table></div>
+<p>If the main number rises and the client's outcome does not, we are automating work that never mattered.</p>
+<h2>What to record for every action</h2>
+<p>Time, client, action, value, decision, reasons, version of the limits, who approved it, seconds taken to approve, and whether it was later reversed.</p>
+<h2>A fair test</h2>
+<p>Choose 40 similar items at random: 20 with the agent, 20 as today, for eight weeks. <strong>Before starting, work out the smallest difference 40 items could show.</strong> If that is bigger than anything useful, use more items or more weeks.</p>
+<h2>What we do with the numbers</h2>
+<div class="t" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>We see</th>
+<th>We do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No harmful actions, and the outcome improves</td>
+<td>Raise one limit, for one action</td>
+</tr>
+<tr>
+<td>Almost no approval is ever rejected</td>
+<td>The limit is probably too tight. Raise it a little</td>
+</tr>
+<tr>
+<td>More than 30% of approvals are rejected</td>
+<td>The agent is proposing bad actions. Fix it before adding features</td>
+</tr>
+<tr>
+<td>No change in the outcome after eight weeks</td>
+<td>Tell the client plainly, then stop or change the use</td>
+</tr>
+</tbody>
+</table></div></div><nav class="pn" aria-label="More documents"><span>Previous: <a href="5-research-to-product-decisions.html">Which research is ready to be a product?</a></span><span>Next: <a href="7-decision-log.html">Decision log</a></span></nav></main></body></html>

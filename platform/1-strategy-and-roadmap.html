@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Strategy and roadmap | Ahnaf Nafi</title><meta name="description" content="What should we build, and in what order?"><style>@font-face{font-family:"Anek Latin";src:url(../anek-latin.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap}
+:root{--ink:#0e3a40;--soft:#46666a;--band:#e4eeec;--line:#bfd1ce;--new:#f0a81c;--link:#0b5f6b;--run:#17724a;--ask:#f0a81c;--no:#a5281f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Anek Latin",system-ui,sans-serif;font-size:1.125rem;line-height:1.5;color:var(--ink);background:#fff}
+.in{max-width:66rem;margin:0 auto;padding:0 1.5rem}
+a{color:var(--link);text-underline-offset:.18em}a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--new);outline-offset:3px}
+header{background:var(--ink);color:#fff;padding:2rem 0 2.75rem}header a{color:#fff}
+h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.05;font-weight:650;font-stretch:80%;max-width:24ch;margin-top:1.75rem}
+header p{max-width:60ch;margin-top:1rem;font-size:1.25rem}
+section{padding:3.25rem 0}.band{background:var(--band)}
+h2{font-size:2rem;line-height:1.1;font-weight:650;font-stretch:85%;margin-bottom:.6rem}
+h3{font-size:1.35rem;line-height:1.2;font-weight:600;font-stretch:90%}
+.lead{max-width:62ch;color:var(--soft)}
+button,select,input{font:inherit;color:inherit}
+main.in{padding:2.5rem 1.5rem 4rem}.doc{max-width:48rem}.doc h2{font-size:1.6rem;margin:2.2rem 0 .6rem}.doc p,.doc ul,.doc ol{margin-bottom:.9rem;max-width:66ch}.doc ul,.doc ol{padding-left:1.3rem}.doc li{margin-bottom:.35rem}
+.t{overflow-x:auto;margin:1rem 0 1.4rem}table{border-collapse:collapse;width:100%;min-width:34rem;font-size:1.05rem;line-height:1.4}th,td{text-align:left;vertical-align:top;padding:.6rem .9rem .6rem 0;border-bottom:1px solid var(--line)}th{border-bottom:2px solid var(--ink);font-weight:600}
+.pn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1.25rem}</style></head><body><header><div class="in"><a href="./">Agent platform</a><h1>Strategy and roadmap</h1><p>What should we build, and in what order?</p></div></header><main class="in"><div class="doc"><p><em>Practice case for an invented company that sells AI agents to businesses in Bangladesh. The clients, dates and targets are examples.</em></p>
+<h2>The bet</h2>
+<p>Many companies can build an agent that suggests an action. Far fewer can tell a client, with evidence, which actions are safe to leave to it. <strong>The platform should win on trusted autonomy: each month, agents safely do a little more on their own.</strong></p>
+<h2>Who it serves</h2>
+<ul>
+<li><strong>Client operations manager:</strong> wants routine work gone, with no surprises.</li>
+<li><strong>Our deployment engineer:</strong> wants to set up a new client without writing new code.</li>
+<li><strong>Client auditor:</strong> wants to know who decided what, and why.</li>
+</ul>
+<h2>Roadmap</h2>
+<p>Each stage starts when the evidence is ready, not on a date.</p>
+<div class="t" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>What we build</th>
+<th>What must be true before the next stage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Now</strong></td>
+<td>One approval engine, client settings in a file, a log of every decision</td>
+<td>300 cases written by outsiders, none slipping through</td>
+</tr>
+<tr>
+<td><strong>Next</strong></td>
+<td>Shadow mode, where the agent decides but nothing runs. A weekly report for the client</td>
+<td>Two clients, four weeks each. People agree with the agent on at least 95% of routine actions</td>
+</tr>
+<tr>
+<td><strong>Later</strong></td>
+<td>Limits that rise when the record is clean and fall after a mistake</td>
+<td>A third client goes live using settings only</td>
+</tr>
+</tbody>
+</table></div>
+<h2>How a new capability gets in</h2>
+<ol>
+<li><strong>Two clients need it.</strong> One client's request stays a client setting.</li>
+<li><strong>It can be checked.</strong> We can write down what a wrong answer looks like.</li>
+<li><strong>It can be undone,</strong> or a person approves it first.</li>
+</ol>
+<h2>What we will not do</h2>
+<ul>
+<li><strong>Let AI judge its own risk.</strong> It can be talked round by the text it reads.</li>
+<li><strong>Sell full automation.</strong> We sell a level of autonomy that has been earned.</li>
+<li><strong>Build a separate version for each client.</strong> It is faster the first time and slower every time after.</li>
+</ul></div><nav class="pn" aria-label="More documents"><span>Previous: <a href="./">Agent platform</a></span><span>Next: <a href="2-field-lessons-to-requirements.html">From field lessons to platform requirements</a></span></nav></main></body></html>
