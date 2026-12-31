@@ -1,36 +1,46 @@
 # Hi, I'm Ahnaf
 
-I turn everyday problems into products people can try. I find the problem, decide what the product should and shouldn't do, then build it until someone can use it.
+I turn everyday problems into products people can try, and use data to check whether they work.
 
 BBA student at IBA, University of Dhaka (major in Finance, minor in Data Science).
 
-**[See the full story behind each product](https://ahnafnafi.github.io/ahnafnafi/)**
+**Hiring for product?** Start with [AI product management](#ai-product-management). **Hiring for data?** Start with [data science](#data-science). Or see it all on [my website](https://ahnafnafi.github.io/ahnafnafi/).
 
-## What should an AI agent be allowed to do on its own?
+## AI product management
 
-**[Try the agent platform](https://ahnafnafi.github.io/ahnafnafi/platform/)**: one approval engine for four kinds of business, with the roadmap, release rules, metrics and decisions behind it. A practice case with invented clients. [Code and tests](https://github.com/ahnafnafi/agent-approval-gate).
+**Start here: [What should an AI agent be allowed to do on its own?](https://github.com/ahnafnafi/agent-approval-gate)** One approval engine for four kinds of business, with [a demo you can try to trick](https://ahnafnafi.github.io/ahnafnafi/platform/). A practice case with invented clients.
 
-## Products
+| What the work needs | Where to see it |
+| --- | --- |
+| Strategy and roadmap | [Strategy and roadmap](https://github.com/ahnafnafi/agent-approval-gate/blob/main/product/1-strategy-and-roadmap.md) |
+| Turning client lessons into requirements | [Field lessons](https://github.com/ahnafnafi/agent-approval-gate/blob/main/product/2-field-lessons-to-requirements.md) |
+| Deciding when an agent is safe to release | [Release readiness](https://github.com/ahnafnafi/agent-approval-gate/blob/main/product/3-release-readiness.md) |
+| Making each new client cheaper to set up | [Building blocks](https://github.com/ahnafnafi/agent-approval-gate/blob/main/product/4-custom-work-to-building-blocks.md) |
+| Telling a good result from a product | [Research to product](https://github.com/ahnafnafi/agent-approval-gate/blob/main/product/5-research-to-product-decisions.md) |
+| Measuring value to clients | [Outcome metrics](https://github.com/ahnafnafi/agent-approval-gate/blob/main/product/6-outcome-metrics.md) |
+| Writing decisions down | [Decision log](https://github.com/ahnafnafi/agent-approval-gate/blob/main/product/7-decision-log.md) |
 
-Vibe-coded with Claude.
+**Products I've taken from a problem to something people can try,** vibe-coded with Claude:
 
-| Product | Who it's for | Where it stands |
+- **[CNF agent app](https://ahnafnafi.github.io/ahnafnafi/demos/cnf-agent-app.html):** one 10-stage path for every shipment, for my family's clearing and forwarding agency.
+- **Doctor-finding platform:** a Bangla and English demo that patients try before our survey, with my MIS team.
+- **[Walkable 3D campuses](https://github.com/ahnafnafi/IPSCin3D):** IBA and Ispahani Public School and College, in a browser.
+- **Plate and my study apps:** tell me which exam needs me first, and bring back every question I get wrong.
+
+## Data science
+
+**Start here: [Can a model beat a garment factory's own targets?](https://github.com/ahnafnafi/garment-productivity)** No, and the project shows why that is the useful answer.
+
+| What the work needs | Where to see it | What it found |
 | --- | --- | --- |
-| [CNF agent app](https://ahnafnafi.github.io/ahnafnafi/demos/cnf-agent-app.html) | my family's clearing and forwarding (CNF) agency and its clients | Prototype and backend built |
-| Doctor-finding platform | patients in Bangladesh, a research project with my MIS team | Clickable demo built, survey next |
-| Plate and my study apps | me: I juggle the GRE, French, research and coursework | Study apps in use |
-| Walkable 3D campuses | people who miss their old school or university | Playable now |
-
-## Seven business decisions, tested on data
-
-| Question | Type of work | Result |
-| --- | --- | --- |
-| [Can a model beat a garment factory's own targets?](https://github.com/ahnafnafi/garment-productivity) | Model evaluation | Best model: 8.6 points. Factory's target: 8.7 points. |
-| [Which customers matter, and do they come back?](https://github.com/ahnafnafi/retail-sql-analytics) | SQL | Share of revenue: 60%. Share of customers: 10%. |
-| [Can we measure impact without an experiment?](https://github.com/ahnafnafi/job-training-impact) | Causal inference | Closest estimate without it: $1,539. Real trial: $1,794. |
-| [Who will be back in hospital within 30 days?](https://github.com/ahnafnafi/hospital-readmission-risk) | Healthcare | Calling the model's list: 24%. Calling at random: 10%. |
-| [Which medicine forecast should a pharmacy trust?](https://github.com/ahnafnafi/medicine-demand-forecast) | Forecasting | Three models averaged: 26%. 8-week average: 29%. |
-| [Service machines on a schedule, or when they show wear?](https://github.com/ahnafnafi/machine-failure-planning) | Predictive maintenance | Sensor rule: 5.3. Fixed schedule: 8.3. |
-| [How should vans reach 100 customers on time?](https://github.com/ahnafnafi/delivery-route-optimizer) | Optimisation | Improved routes: 787. Nearest stop first: 1,392. |
+| Checking whether AI really helps | [Garment productivity](https://github.com/ahnafnafi/garment-productivity) | Best model off by 8.6 points, the factory's own target by 8.7: a tie |
+| Cause and effect without an experiment | [Job training impact](https://github.com/ahnafnafi/job-training-impact) | Closest estimate $1,539, true answer $1,794, and a check that shows part of it was luck |
+| Designing a fair trial | [Incentive trial](https://github.com/ahnafnafi/garment-productivity/blob/main/EXPERIMENT_DESIGN.md) | 12 weeks can detect a gain of about 6 points |
+| Forecasting (ARIMA, Prophet) | [Medicine demand](https://github.com/ahnafnafi/medicine-demand-forecast) | 26% error against 29% for a simple average |
+| Health risk scores and fairness | [Hospital readmission](https://github.com/ahnafnafi/hospital-readmission-risk) | Calling 10% of patients reaches 24% of readmissions. Weakest for the oldest patients |
+| Predicting time to failure | [Machine servicing](https://github.com/ahnafnafi/machine-failure-planning) | 36% cheaper than a fixed schedule, on simulated engines |
+| SQL | [Retail questions](https://github.com/ahnafnafi/retail-sql-analytics) | 10% of customers bring in 60% of revenue |
+| Optimisation | [Delivery routes](https://github.com/ahnafnafi/delivery-route-optimizer) | 43% less distance than visiting the nearest stop first |
+| Documenting a model | [Model card](https://github.com/ahnafnafi/garment-productivity/blob/main/MODEL_CARD.md) | Data, results, limits and when to retrain |
 
 **Contact:** ahnafnafi969@gmail.com
