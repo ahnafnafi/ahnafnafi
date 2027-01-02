@@ -23,7 +23,7 @@ BBA student at IBA, University of Dhaka, completing my 6th semester.
 **Products I've taken from a problem to something people can try,** vibe-coded with Claude:
 
 - **[CNF agent app](https://ahnafnafi.github.io/ahnafnafi/demos/cnf-agent-app.html):** one 10-stage path for every shipment, for my family's clearing and forwarding agency. [Code](https://github.com/ahnafnafi/cnf-agent-app)
-- **[Doctor-finding platform](https://ahnafnafi.github.io/ahnafnafi/demos/doctor-platform.html):** a Bangla and English demo that patients try before our survey, with my MIS team. [Code](https://github.com/ahnafnafi/doctor-finding-platform)
+- **[Doctor-finding platform](https://ahnafnafi.github.io/ahnafnafi/demos/doctor-platform.html):** a Bangla and English demo that patients try before my survey. I designed and built it for an MIS research project. [Code](https://github.com/ahnafnafi/doctor-finding-platform)
 - **Walkable 3D campuses,** in a browser: [IBA](https://ahnafnafi.github.io/ahnafnafi/demos/iba-campus.html) ([code](https://github.com/ahnafnafi/iba-campus-3d)) and [Ispahani Public School and College](https://ahnafnafi.github.io/ahnafnafi/demos/ispahani-campus.html) ([code](https://github.com/ahnafnafi/IPSCin3D)).
 - **Plate and my study apps:** tell me which exam needs me first, and bring back every question I get wrong.
 
